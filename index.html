@@ -2,93 +2,326 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#071d3d">
-<meta name="description" content="Website resmi profil, daftar riwayat hidup, portofolio, layanan, sertifikat, dan karya digital Latif Safruddin.">
+<meta name="description" content="Website resmi profil, daftar riwayat hidup, portofolio, layanan, dan karya digital Latif Safruddin lengkap dengan Preview Canvas interaktif.">
 <title>Latif Safruddin | Digital Creator & AI Consultant</title>
 <style>
-:root{--navy:#061b39;--navy2:#0b2a52;--gold:#efbd48;--gold2:#ffe29a;--paper:#f7f3e9;--paper2:#fffdf8;--ink:#17243a;--muted:#667085;--line:#e8dfcc;--green:#16a765;--shadow:0 12px 32px #071d3d18}
-[data-theme="dark"]{--paper:#091526;--paper2:#10233b;--ink:#f5f0e4;--muted:#b4c0d0;--line:#2a405c;--shadow:0 12px 32px #0005}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:118px}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 "Segoe UI",Arial,sans-serif;transition:.25s}
-a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1500px,94%);margin:auto}
-.topline{background:#04152d;color:#f8e8bd;font-size:12px;border-bottom:1px solid #d3a63e55}.topline .wrap{min-height:36px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}.topline a:hover{color:var(--gold)}
-.topnav{background:linear-gradient(100deg,#061a37,#0b2a53);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 5px 20px #061a3730;border-bottom:1px solid #d4a84670}.navrow{min-height:68px;display:flex;align-items:center;gap:22px}.brand{display:flex;align-items:center;gap:12px;min-width:265px}.brandmark{font:700 43px/1 Georgia,serif;color:var(--gold);text-shadow:0 2px #6f4812}.brandname{font:700 21px/1.15 Georgia,serif}.brandname small{display:block;font:11px/1.5 "Segoe UI",sans-serif;color:#d8dfeb}.navlinks{display:flex;align-items:center;justify-content:center;gap:5px;flex:1}.navlinks a{font-size:13px;padding:10px 12px;border-radius:22px;white-space:nowrap;color:#f6f3ec}.navlinks a:hover,.navlinks a.active{background:linear-gradient(#ffe18c,#e8a928);color:#17243a;font-weight:700}.navtools{display:flex;gap:6px;align-items:center}.smallbtn{border:1px solid #c89b3c;background:#0b2a52;color:white;padding:7px 10px;border-radius:20px;cursor:pointer;font-size:12px}.smallbtn.on{background:var(--gold);color:#15243a}.download{background:linear-gradient(#ffe18b,#e7a51e);color:#17243a;border:0;border-radius:24px;padding:11px 17px;font-weight:800;white-space:nowrap;box-shadow:0 4px 12px #0003}.menu-toggle{display:none;background:none;border:1px solid #ffffff55;color:white;border-radius:9px;padding:8px 11px}
-.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 68% 45%,#1c5b91 0,#0d315b 34%,#061a37 76%);color:#fff;min-height:350px;border-bottom:5px solid var(--gold)}.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 28px,#e9b94b08 29px 31px);pointer-events:none}.hero:after{content:"";position:absolute;inset:auto 0 0;height:9px;background:linear-gradient(90deg,#8b5d17,#f8d77d,#8b5d17)}
-.hero-grid{min-height:350px;display:grid;grid-template-columns:330px 1fr 270px;gap:28px;align-items:end;position:relative;z-index:1}.hero-person{height:345px;align-self:end;display:flex;align-items:end;justify-content:center;position:relative}.hero-person:before{content:"";position:absolute;inset:20px 0 0;border:1px solid #e7bd5c77;border-radius:180px 180px 0 0;background:linear-gradient(145deg,#e4b84b22,transparent);}.hero-person img{position:relative;z-index:1;width:100%;height:335px;object-fit:cover;object-position:50% 15%;mask-image:linear-gradient(#000 86%,transparent);filter:drop-shadow(0 6px 12px #0008)}
-.hero-copy{padding:42px 0 45px}.script{font:italic 700 clamp(25px,3vw,39px) Georgia,serif;color:var(--gold);margin:0}.hero h1{font:700 clamp(42px,5.4vw,74px)/1 Georgia,serif;margin:2px 0 10px;letter-spacing:-2px;text-shadow:0 4px 8px #0005}.hero-role{font-weight:800;color:#ffd15e;font-size:clamp(16px,1.8vw,22px);margin:0 0 13px}.hero-quote{font:italic 700 19px/1.35 Georgia,serif;color:#f5f0e7;max-width:590px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.btn-gold,.btn-outline{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:24px;font-weight:800;font-size:13px;cursor:pointer}.btn-gold{background:linear-gradient(#ffe18a,#e8a51c);color:#18253a;border:0}.btn-outline{border:1px solid var(--gold);color:white;background:#071d3d88}.hero-motto{align-self:center;text-align:center;font:italic 700 24px/1.35 Georgia,serif;color:#fff;text-shadow:0 3px 9px #000b;transform:rotate(-5deg);padding:20px 0}.hero-motto span{color:#ffd15e}
-.temple{position:absolute;right:7%;bottom:0;width:390px;height:285px;opacity:.25;pointer-events:none}.temple svg{width:100%;height:100%;fill:#c8d5e2;filter:drop-shadow(0 0 12px #fff)}
-.ornament{position:absolute;top:0;bottom:0;width:75px;opacity:.75;background-color:transparent;background-image:radial-gradient(circle at 50% 10%,#d49b2e 0 3px,transparent 4px),radial-gradient(ellipse at 0 50%,transparent 45%,#d49b2e 46% 48%,transparent 50%);background-size:25px 35px,42px 52px}.ornament.left{left:0}.ornament.right{right:0;transform:scaleX(-1)}
-main{padding:18px 0 35px}.intro-grid{display:grid;grid-template-columns:1.15fr 1fr .9fr .85fr;gap:14px;margin-bottom:17px}.panel{background:var(--paper2);border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow);overflow:hidden}.panel-title{margin:0;background:linear-gradient(100deg,#08264d,#174b79 72%,#d2a346);color:white;padding:8px 14px;font-size:17px;font-weight:800;display:flex;gap:9px;align-items:center}.panel-body{padding:13px 15px}.profile-mini{font-size:13px;line-height:1.48}.profile-mini p{margin:0 0 9px}.textlink{color:#0c3c70;text-decoration:underline;font-weight:700;font-size:13px}[data-theme="dark"] .textlink{color:#f2c966}
-.timeline-list{list-style:none;padding:0;margin:0}.timeline-list li{position:relative;padding:0 0 10px 21px;font-size:12px;line-height:1.45}.timeline-list li:before{content:"";position:absolute;left:0;top:4px;width:10px;height:10px;border-radius:50%;background:linear-gradient(#ffe28b,#bd8120);box-shadow:0 0 0 3px #e4b94b22}.timeline-list b{margin-right:5px}.checklist{list-style:none;margin:0;padding:0}.checklist li{font-size:12px;padding:3px 0;display:flex;gap:8px;align-items:center}.checklist li:before{content:"✓";background:#18ad69;color:white;border-radius:50%;width:15px;height:15px;display:inline-grid;place-items:center;font-weight:900;font-size:10px;flex:none}
-.work-layout{display:grid;grid-template-columns:1fr 270px;gap:15px}.work-panel{background:linear-gradient(120deg,#071d3d,#103d70);padding:10px;border-radius:16px;box-shadow:var(--shadow);color:white}.work-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 5px 9px}.work-head h2{font:700 20px Georgia,serif;margin:0}.work-head a{background:linear-gradient(#ffe18a,#e8a51c);color:#17243a;border-radius:20px;padding:8px 14px;font-size:12px;font-weight:800}.project-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}.project{min-height:124px;border:1px solid #e9bd5c;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;justify-content:end;padding:12px;background:linear-gradient(145deg,var(--c1),var(--c2));position:relative;isolation:isolate}.project:before{content:attr(data-symbol);position:absolute;inset:7px 8px auto auto;font-size:34px;opacity:.28;z-index:-1}.project:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#03152be8,transparent 88%);z-index:-1}.project strong{font:700 15px/1.15 Georgia,serif;color:white}.project small{font-size:10px;color:#ffe29a;margin-top:5px}.service-panel{background:linear-gradient(150deg,#08264d,#061a37);border:1px solid #d8ad4b;border-radius:16px;color:white;padding:15px;box-shadow:var(--shadow)}.service-panel h2{font:700 20px Georgia,serif;color:#ffd15e;margin:0 0 10px}.service-panel ul{list-style:none;padding:0;margin:0 0 13px}.service-panel li{font-size:12px;padding:4px 0}.service-panel li:before{content:"✓";color:#ffd15e;font-weight:900;margin-right:8px}.service-panel a{display:inline-block;background:linear-gradient(#ffe18a,#e8a51c);color:#14233a;padding:9px 15px;border-radius:22px;font-weight:800;font-size:12px}
-.section{padding:45px 0 10px}.section-heading{text-align:center;margin-bottom:22px}.kicker{color:#ae812a;text-transform:uppercase;font-weight:800;letter-spacing:.17em;font-size:11px}.section-heading h2{font:700 clamp(28px,3vw,38px) Georgia,serif;color:var(--ink);margin:4px 0}.section-heading p{color:var(--muted);margin:0}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.info-card{background:var(--paper2);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow)}.info-card h3{font:700 18px Georgia,serif;margin:0 0 8px}.info-card p{color:var(--muted);font-size:13px;margin:0}.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.service-tile{padding:18px;background:var(--paper2);border:1px solid var(--line);border-radius:13px;text-align:center}.service-tile .ico{font-size:26px}.service-tile h3{font-size:14px;margin:5px 0}.service-tile p{font-size:12px;color:var(--muted);margin:0}
+:root{
+  --navy:#061b39;
+  --navy2:#0b2a52;
+  --gold:#efbd48;
+  --gold2:#ffe29a;
+  --paper:#f7f3e9;
+  --paper2:#fffdf8;
+  --ink:#17243a;
+  --muted:#667085;
+  --line:#e8dfcc;
+  --green:#16a765;
+  --shadow:0 12px 32px #071d3d18;
+}
+[data-theme="dark"]{
+  --paper:#091526;
+  --paper2:#10233b;
+  --ink:#f5f0e4;
+  --muted:#b4c0d0;
+  --line:#2a405c;
+  --shadow:0 12px 32px #0005;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:118px}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 "Segoe UI",Arial,sans-serif;transition:.25s;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button,select,input{font:inherit}
+.wrap{width:min(1500px,94%);margin:auto}
 
-/* Compact Poster CV & Sertifikat */
-.doc-showcase{margin-top:24px;display:grid;grid-template-columns:195px 1fr;gap:18px;align-items:start}
-.mini-poster{background:linear-gradient(160deg,#061a37,#0e3566);border:2px solid var(--gold);border-radius:13px;padding:11px;color:#fff;box-shadow:var(--shadow);cursor:pointer;transition:.2s;text-align:center}
-.mini-poster:hover,.cert-card:hover{transform:translateY(-3px);box-shadow:0 14px 28px #071d3d28}
-.mini-poster-frame{aspect-ratio:3/4;border:1px solid #efbd4888;border-radius:9px;padding:10px;background:radial-gradient(circle at top,#184e82,#061833 78%);display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
-.mini-poster-badge{font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:#ffe29a;font-weight:800}
-.mini-poster-avatar{width:54px;height:54px;margin:4px auto;border-radius:50%;border:2px solid var(--gold);background:#0c2d57;display:grid;place-items:center;font:700 20px Georgia,serif;color:var(--gold)}
-.mini-poster-title{font:700 13px/1.15 Georgia,serif;color:#ffd15e}
-.mini-poster-sub{font-size:9px;color:#dbe4f0;line-height:1.3}
-.mini-poster-lines{text-align:left;font-size:8.5px;color:#f5ebd0;border-top:1px solid #efbd4855;padding-top:6px;line-height:1.45}
-.mini-poster-cta{display:inline-block;margin-top:8px;font-size:11px;font-weight:800;color:#ffe29a}
-.cert-box{background:var(--paper2);border:1px solid var(--line);border-radius:14px;padding:15px;box-shadow:var(--shadow)}
-.cert-box-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px;flex-wrap:wrap}
-.cert-box-head h3{font:700 17px Georgia,serif;margin:0}
+/* Topbar & Navigation */
+.topline{background:#04152d;color:#f8e8bd;font-size:12px;border-bottom:1px solid #d3a63e55}
+.topline .wrap{min-height:36px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.topline a:hover{color:var(--gold)}
+.topnav{background:linear-gradient(100deg,#061a37,#0b2a53);color:#fff;position:sticky;top:0;z-index:40;box-shadow:0 5px 20px #061a3730;border-bottom:1px solid #d4a84670}
+.navrow{min-height:68px;display:flex;align-items:center;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;min-width:255px}
+.brandmark{font:700 43px/1 Georgia,serif;color:var(--gold);text-shadow:0 2px #6f4812}
+.brandname{font:700 21px/1.15 Georgia,serif}
+.brandname small{display:block;font:11px/1.5 "Segoe UI",sans-serif;color:#d8dfeb}
+.navlinks{display:flex;align-items:center;justify-content:center;gap:4px;flex:1;flex-wrap:wrap}
+.navlinks a{font-size:13px;padding:9px 11px;border-radius:22px;white-space:nowrap;color:#f6f3ec;transition:.2s}
+.navlinks a:hover,.navlinks a.active{background:linear-gradient(#ffe18c,#e8a928);color:#17243a;font-weight:700}
+.navtools{display:flex;gap:6px;align-items:center}
+.smallbtn{border:1px solid #c89b3c;background:#0b2a52;color:white;padding:7px 10px;border-radius:20px;cursor:pointer;font-size:12px;transition:.2s}
+.smallbtn.on{background:var(--gold);color:#15243a;font-weight:700}
+.download{background:linear-gradient(#ffe18b,#e7a51e);color:#17243a;border:0;border-radius:24px;padding:10px 16px;font-weight:800;white-space:nowrap;box-shadow:0 4px 12px #0003;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.menu-toggle{display:none;background:none;border:1px solid #ffffff55;color:white;border-radius:9px;padding:8px 11px;cursor:pointer}
+
+/* Hero Section */
+.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 68% 45%,#1c5b91 0,#0d315b 34%,#061a37 76%);color:#fff;min-height:350px;border-bottom:5px solid var(--gold)}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 28px,#e9b94b08 29px 31px);pointer-events:none}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:9px;background:linear-gradient(90deg,#8b5d17,#f8d77d,#8b5d17)}
+.hero-grid{min-height:350px;display:grid;grid-template-columns:330px 1fr 270px;gap:28px;align-items:end;position:relative;z-index:1}
+.hero-person{height:345px;align-self:end;display:flex;align-items:end;justify-content:center;position:relative}
+.hero-person:before{content:"";position:absolute;inset:18px 18px 0;border:2px solid #e7bd5caa;border-radius:180px 180px 0 0;background:linear-gradient(145deg,#e4b84b26,transparent);box-shadow:0 0 24px #efbd4833}
+.hero-person img{position:relative;z-index:1;width:calc(100% - 48px);height:316px;object-fit:cover;object-position:50% 12%;border-radius:160px 160px 0 0;border:2px solid #ffe29a66;border-bottom:0;mask-image:linear-gradient(#000 90%,transparent);filter:drop-shadow(0 8px 16px #0009)}
+.hero-copy{padding:42px 0 45px}
+.script{font:italic 700 clamp(25px,3vw,39px) Georgia,serif;color:var(--gold);margin:0}
+.hero h1{font:700 clamp(42px,5.4vw,74px)/1 Georgia,serif;margin:2px 0 10px;letter-spacing:-2px;text-shadow:0 4px 8px #0005}
+.hero-role{font-weight:800;color:#ffd15e;font-size:clamp(16px,1.8vw,22px);margin:0 0 13px}
+.hero-quote{font:italic 700 19px/1.35 Georgia,serif;color:#f5f0e7;max-width:590px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.btn-gold,.btn-outline{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:24px;font-weight:800;font-size:13px;cursor:pointer;transition:.2s}
+.btn-gold{background:linear-gradient(#ffe18a,#e8a51c);color:#18253a;border:0}
+.btn-gold:hover,.btn-outline:hover{transform:translateY(-1px)}
+.btn-outline{border:1px solid var(--gold);color:white;background:#071d3d88}
+.hero-motto{align-self:center;text-align:center;font:italic 700 24px/1.35 Georgia,serif;color:#fff;text-shadow:0 3px 9px #000b;transform:rotate(-5deg);padding:20px 0}
+.hero-motto span{color:#ffd15e}
+.temple{position:absolute;right:7%;bottom:0;width:390px;height:285px;opacity:.25;pointer-events:none}
+.temple svg{width:100%;height:100%;fill:#c8d5e2;filter:drop-shadow(0 0 12px #fff)}
+.ornament{position:absolute;top:0;bottom:0;width:75px;opacity:.75;background-color:transparent;background-image:radial-gradient(circle at 50% 10%,#d49b2e 0 3px,transparent 4px),radial-gradient(ellipse at 0 50%,transparent 45%,#d49b2e 46% 48%,transparent 50%);background-size:25px 35px,42px 52px}
+.ornament.left{left:0}
+.ornament.right{right:0;transform:scaleX(-1)}
+
+/* Main Content & Panels */
+main{padding:18px 0 35px}
+.intro-grid{display:grid;grid-template-columns:1.15fr 1fr .9fr .85fr;gap:14px;margin-bottom:17px}
+.panel{background:var(--paper2);border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow);overflow:hidden}
+.panel-title{margin:0;background:linear-gradient(100deg,#08264d,#174b79 72%,#d2a346);color:white;padding:8px 14px;font-size:17px;font-weight:800;display:flex;gap:9px;align-items:center}
+.panel-body{padding:13px 15px}
+.profile-mini{font-size:13px;line-height:1.48}
+.profile-mini p{margin:0 0 9px}
+.textlink{color:#0c3c70;text-decoration:underline;font-weight:700;font-size:13px;display:inline-block;margin-top:6px}
+[data-theme="dark"] .textlink{color:#f2c966}
+.timeline-list{list-style:none;padding:0;margin:0}
+.timeline-list li{position:relative;padding:0 0 10px 21px;font-size:12px;line-height:1.45}
+.timeline-list li:before{content:"";position:absolute;left:0;top:4px;width:10px;height:10px;border-radius:50%;background:linear-gradient(#ffe28b,#bd8120);box-shadow:0 0 0 3px #e4b94b22}
+.timeline-list b{margin-right:5px}
+.checklist{list-style:none;margin:0;padding:0}
+.checklist li{font-size:12px;padding:3px 0;display:flex;gap:8px;align-items:center}
+.checklist li:before{content:"✓";background:#18ad69;color:white;border-radius:50%;width:15px;height:15px;display:inline-grid;place-items:center;font-weight:900;font-size:10px;flex:none}
+
+/* Portfolio & Services */
+.work-layout{display:grid;grid-template-columns:1fr 270px;gap:15px}
+.work-panel{background:linear-gradient(120deg,#071d3d,#103d70);padding:10px;border-radius:16px;box-shadow:var(--shadow);color:white}
+.work-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 5px 9px;flex-wrap:wrap}
+.work-head h2{font:700 20px Georgia,serif;margin:0}
+.work-head a{background:linear-gradient(#ffe18a,#e8a51c);color:#17243a;border-radius:20px;padding:8px 14px;font-size:12px;font-weight:800}
+.project-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.project{min-height:124px;border:1px solid #e9bd5c;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;justify-content:end;padding:12px;background:linear-gradient(145deg,var(--c1),var(--c2));position:relative;isolation:isolate;transition:.2s}
+.project:hover{transform:translateY(-2px);box-shadow:0 8px 18px #0006}
+.project:before{content:attr(data-symbol);position:absolute;inset:7px 8px auto auto;font-size:34px;opacity:.28;z-index:-1}
+.project:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#03152be8,transparent 88%);z-index:-1}
+.project strong{font:700 15px/1.15 Georgia,serif;color:white}
+.project small{font-size:10px;color:#ffe29a;margin-top:5px}
+.service-panel{background:linear-gradient(150deg,#08264d,#061a37);border:1px solid #d8ad4b;border-radius:16px;color:white;padding:15px;box-shadow:var(--shadow)}
+.service-panel h2{font:700 20px Georgia,serif;color:#ffd15e;margin:0 0 10px}
+.service-panel ul{list-style:none;padding:0;margin:0 0 13px}
+.service-panel li{font-size:12px;padding:4px 0}
+.service-panel li:before{content:"✓";color:#ffd15e;font-weight:900;margin-right:8px}
+.service-panel a{display:inline-block;background:linear-gradient(#ffe18a,#e8a51c);color:#14233a;padding:9px 15px;border-radius:22px;font-weight:800;font-size:12px}
+
+/* Sections */
+.section{padding:45px 0 10px}
+.section-heading{text-align:center;margin-bottom:22px}
+.kicker{color:#ae812a;text-transform:uppercase;font-weight:800;letter-spacing:.17em;font-size:11px}
+.section-heading h2{font:700 clamp(28px,3vw,38px) Georgia,serif;color:var(--ink);margin:4px 0}
+.section-heading p{color:var(--muted);margin:0}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.info-card{background:var(--paper2);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:var(--shadow)}
+.info-card h3{font:700 18px Georgia,serif;margin:0 0 8px}
+.info-card p{color:var(--muted);font-size:13px;margin:0}
+.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.service-tile{padding:18px;background:var(--paper2);border:1px solid var(--line);border-radius:13px;text-align:center;box-shadow:var(--shadow)}
+.service-tile .ico{font-size:26px}
+.service-tile h3{font-size:14px;margin:5px 0}
+.service-tile p{font-size:12px;color:var(--muted);margin:0}
+
+/* Compact Poster CV & Certificates Showcase */
+.compact-showcase{margin-top:22px;display:grid;grid-template-columns:220px 1fr;gap:16px;align-items:stretch}
+.cv-thumb-card{background:linear-gradient(155deg,#071d3d,#0f3564);border:1px solid #d8ab47;border-radius:14px;padding:12px;color:#fff;box-shadow:var(--shadow);cursor:pointer;display:flex;flex-direction:column;justify-content:space-between;transition:.2s;text-align:left}
+.cv-thumb-card:hover{transform:translateY(-2px);box-shadow:0 12px 26px #071d3d35}
+.cv-mini-sheet{background:linear-gradient(160deg,#082246,#123e73);border:1px solid #efbd4888;border-radius:10px;padding:10px;position:relative;overflow:hidden}
+.cv-mini-top{display:flex;align-items:center;gap:9px;margin-bottom:6px}
+.mini-poster-avatar{width:46px;height:56px;border-radius:8px;border:1.5px solid var(--gold);overflow:hidden;flex:none;background:#b91c1c;box-shadow:0 4px 10px #0006}
+.mini-poster-avatar img{width:100%;height:100%;object-fit:cover;object-position:50% 15%;display:block}
+.cv-mini-badge{display:inline-block;background:var(--gold);color:#17243a;font-size:9px;font-weight:800;padding:2px 7px;border-radius:999px;margin-bottom:4px}
+.cv-mini-sheet h4{font:700 13px/1.2 Georgia,serif;color:#ffe29a;margin:0 0 2px}
+.cv-mini-sheet p{font-size:10px;line-height:1.35;color:#dce6f5;margin:0}
+.cv-thumb-foot{display:flex;align-items:center;justify-content:space-between;font-size:11px;font-weight:700;color:#ffe29a;margin-top:9px}
+
+.cert-box{background:var(--paper2);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow)}
+.cert-box-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.cert-box-head h3{font:700 17px Georgia,serif;margin:0;color:var(--ink)}
 .cert-box-head span{font-size:11px;color:var(--muted)}
 .cert-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.cert-card{border:1px solid var(--line);border-radius:11px;padding:10px;background:var(--paper);cursor:pointer;transition:.2s;display:flex;flex-direction:column;justify-content:space-between;min-height:132px;position:relative;overflow:hidden}
-.cert-card:before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--accent,#d49b2e)}
-.cert-tag{font-size:9.5px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--accent,#9a6b16)}
-.cert-card h4{font:700 12.5px/1.3 "Segoe UI",sans-serif;margin:5px 0 4px;color:var(--ink)}
-.cert-card p{font-size:11px;color:var(--muted);margin:0;line-height:1.35}
-.cert-foot{margin-top:8px;font-size:10.5px;font-weight:700;color:#0c3c70;display:flex;justify-content:space-between;align-items:center}[data-theme="dark"] .cert-foot{color:#f2c966}
+.cert-card{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--c-accent,#d8a53a);border-radius:11px;padding:10px 11px;cursor:pointer;display:flex;flex-direction:column;justify-content:space-between;transition:.2s;text-align:left}
+.cert-card:hover{transform:translateY(-2px);border-color:var(--gold);box-shadow:0 8px 18px #071d3d18}
+.cert-tag{font-size:10px;font-weight:800;color:#9d6f1b;text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px;display:block}
+[data-theme="dark"] .cert-tag{color:#f5cb67}
+.cert-card h4{font:700 12.5px/1.3 Georgia,serif;margin:0 0 5px;color:var(--ink)}
+.cert-card p{font-size:11px;line-height:1.35;color:var(--muted);margin:0 0 8px}
+.cert-meta{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:10px;font-weight:700;color:#0c3c70;border-top:1px dashed var(--line);padding-top:6px}
+[data-theme="dark"] .cert-meta{color:#ffd56b}
 
-/* Modal Lightbox Ringkas */
-.doc-modal{position:fixed;inset:0;background:#041124cc;backdrop-filter:blur(3px);z-index:50;display:none;align-items:center;justify-content:center;padding:16px}
-.doc-modal.open{display:flex}
-.doc-dialog{background:var(--paper2);color:var(--ink);border:2px solid var(--gold);border-radius:16px;width:min(680px,100%);max-height:88vh;overflow:auto;padding:20px;box-shadow:0 20px 50px #0008;position:relative}
-.doc-close{position:sticky;top:0;float:right;background:var(--navy);color:#fff;border:1px solid var(--gold);border-radius:20px;padding:5px 12px;font-size:12px;font-weight:700;cursor:pointer}
-.doc-dialog h3{font:700 21px/1.25 Georgia,serif;margin:0 0 6px;padding-right:75px}
-.doc-meta{font-size:12px;color:var(--muted);margin-bottom:14px}
-.doc-list{margin:8px 0 0;padding-left:18px;font-size:13px;line-height:1.55}
-.doc-table{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:10px}
-.doc-table th,.doc-table td{border:1px solid var(--line);padding:6px 9px;text-align:left}
-.doc-table th{background:#08264d;color:#fff}
+/* Lightbox Modal */
+.modal-backdrop{position:fixed;inset:0;background:#020b18c8;backdrop-filter:blur(4px);z-index:80;display:none;align-items:center;justify-content:center;padding:14px}
+.modal-backdrop.open{display:flex}
+.modal-card{width:min(760px,95vw);max-height:90vh;overflow:auto;background:var(--paper2);border:2px solid var(--gold);border-radius:16px;padding:18px 20px;color:var(--ink);box-shadow:0 24px 60px #000b}
+.modal-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:14px}
+.modal-head h3{margin:0;font-family:Georgia,serif;font-size:19px;color:var(--ink)}
+.close-modal{background:var(--navy);color:#fff;border:1px solid var(--gold);border-radius:50%;width:32px;height:32px;font-weight:900;cursor:pointer;flex:none}
+.modal-badge{display:inline-block;background:linear-gradient(#ffe18a,#e7a51e);color:#17243a;font-size:11px;font-weight:800;padding:3px 10px;border-radius:999px;margin-bottom:8px}
+.modal-meta-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:12px;margin:10px 0}
+.modal-list{margin:8px 0 0;padding-left:18px;font-size:12.5px;line-height:1.5;columns:2;column-gap:22px}
+.modal-list li{break-inside:avoid;margin-bottom:4px}
+.cv-poster-full{background:linear-gradient(145deg,#061a37,#0e3564);border:2px solid var(--gold);border-radius:14px;padding:16px;color:#fff}
+.cv-poster-header{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.cv-poster-photo{width:78px;height:96px;border-radius:10px;border:2px solid var(--gold);object-fit:cover;object-position:50% 15%;background:#b91c1c;box-shadow:0 6px 16px #0008;flex:none}
+.cv-poster-full h4{font:700 20px Georgia,serif;color:#ffe29a;margin:0 0 4px}
+.cv-poster-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px;font-size:12px}
+.cv-poster-box{background:#0b284e;border:1px solid #efbd4855;border-radius:10px;padding:10px}
+.cv-poster-box strong{display:block;color:#ffd15e;margin-bottom:4px;font-size:12px}
 
-.contactband{margin-top:48px;background:linear-gradient(100deg,#04162e,#0b2e57);color:white;border-top:5px solid var(--gold);position:relative;overflow:hidden}.contactband:before{content:"";position:absolute;left:0;right:0;top:0;height:12px;background:repeating-linear-gradient(135deg,#d8a53a 0 2px,transparent 2px 15px);opacity:.6}.contactgrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:25px;padding:30px 0}.contactgrid h3{font:700 19px Georgia,serif;color:#ffe08b;margin:0 0 10px}.contactgrid p,.contactgrid a{font-size:13px;color:#e8edf5;margin:4px 0;display:block}.socials{display:flex;gap:8px;flex-wrap:wrap}.socials a{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#fff;color:#092448;font-weight:900;font-size:12px}
+/* Contact & Footer */
+.contactband{margin-top:48px;background:linear-gradient(100deg,#04162e,#0b2e57);color:white;border-top:5px solid var(--gold);position:relative;overflow:hidden}
+.contactband:before{content:"";position:absolute;left:0;right:0;top:0;height:12px;background:repeating-linear-gradient(135deg,#d8a53a 0 2px,transparent 2px 15px);opacity:.6}
+.contactgrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:25px;padding:30px 0}
+.contactgrid h3{font:700 19px Georgia,serif;color:#ffe08b;margin:0 0 10px}
+.contactgrid p,.contactgrid a{font-size:13px;color:#e8edf5;margin:4px 0;display:block}
+.socials{display:flex;gap:8px;flex-wrap:wrap}
+.socials a{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#fff;color:#092448;font-weight:900;font-size:12px}
 footer{background:#031329;color:#b9c6d6;text-align:center;padding:14px;font-size:12px;border-top:1px solid #d7a945}
-@media(max-width:1200px){.brand{min-width:220px}.navlinks a{padding:9px 8px;font-size:12px}.hero-grid{grid-template-columns:275px 1fr 200px}.intro-grid{grid-template-columns:repeat(2,1fr)}.project-grid{grid-template-columns:repeat(3,1fr)}.cert-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:900px){.navrow{flex-wrap:wrap;padding:8px 0}.brand{flex:1}.menu-toggle{display:block}.navtools{order:2}.download{display:none}.navlinks{display:none;order:3;flex-basis:100%;flex-direction:column;align-items:stretch;padding:8px 0}.navlinks.open{display:flex}.navlinks a{padding:10px 14px}.hero-grid{grid-template-columns:230px 1fr;gap:18px}.hero-motto{display:none}.hero-person{height:300px}.hero-person img{height:290px}.hero{min-height:310px}.hero-grid{min-height:310px}.work-layout{grid-template-columns:1fr}.service-panel{display:grid;grid-template-columns:1fr 1fr;align-items:center}.service-panel h2{grid-column:1/-1}.doc-showcase{grid-template-columns:1fr}}
-@media(max-width:600px){.topline .wrap{gap:6px 13px;padding:7px 0;font-size:10px}.topline .hide-mobile{display:none}.brand{min-width:0}.brandmark{font-size:36px}.brandname{font-size:17px}.navtools{gap:4px}.smallbtn{padding:6px 8px}.hero-grid{grid-template-columns:115px 1fr;gap:13px;min-height:260px}.hero-person{height:245px}.hero-person img{height:238px}.hero-copy{padding:35px 0 30px}.script{font-size:21px}.hero h1{font-size:37px;letter-spacing:-1px}.hero-role{font-size:13px}.hero-quote{font-size:14px}.hero-actions{gap:7px;margin-top:12px}.btn-gold,.btn-outline{padding:8px 11px;font-size:11px}.ornament{width:20px;opacity:.25}.temple{width:200px;height:170px;right:0;opacity:.13}.intro-grid{grid-template-columns:1fr}.project-grid{grid-template-columns:repeat(2,1fr)}.project{min-height:110px}.three{grid-template-columns:1fr}.service-grid{grid-template-columns:repeat(2,1fr)}.cert-grid{grid-template-columns:1fr}.contactgrid{grid-template-columns:1fr;gap:14px}.section{padding-top:34px}.panel-title{font-size:16px}}
-@media print{.topline,.topnav,.hero-actions,.contactband,footer,.doc-modal{display:none!important}body{background:#fff;color:#111}.hero{background:#fff;color:#111;min-height:0}.hero-grid{min-height:0;grid-template-columns:160px 1fr}.hero-person{height:190px}.hero-person img{height:180px}.hero-copy{padding:15px}.hero h1,.hero-quote{color:#111}.hero-role,.script{color:#8a641e}.intro-grid{grid-template-columns:repeat(2,1fr)}.work-layout{grid-template-columns:1fr}.project-grid{grid-template-columns:repeat(3,1fr)}.service-panel{display:none}.panel,.info-card,.cert-box{box-shadow:none;break-inside:avoid}.section{padding:20px 0}}
+
+@media(max-width:1200px){
+  .brand{min-width:220px}
+  .navlinks a{padding:9px 8px;font-size:12px}
+  .hero-grid{grid-template-columns:275px 1fr 200px}
+  .intro-grid{grid-template-columns:repeat(2,1fr)}
+  .project-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:900px){
+  .navrow{flex-wrap:wrap;padding:8px 0}
+  .brand{flex:1}
+  .menu-toggle{display:block}
+  .navtools{order:2}
+  .download{display:none}
+  .navlinks{display:none;order:3;flex-basis:100%;flex-direction:column;align-items:stretch;padding:8px 0}
+  .navlinks.open{display:flex}
+  .navlinks a{padding:10px 14px}
+  .hero-grid{grid-template-columns:230px 1fr;gap:18px}
+  .hero-motto{display:none}
+  .hero-person{height:300px}
+  .hero-person img{height:290px}
+  .hero,.hero-grid{min-height:310px}
+  .work-layout{grid-template-columns:1fr}
+  .service-panel{display:grid;grid-template-columns:1fr 1fr;align-items:center}
+  .service-panel h2{grid-column:1/-1}
+  .compact-showcase{grid-template-columns:1fr}
+  .cert-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+  .topline .wrap{gap:6px 13px;padding:7px 0;font-size:10px}
+  .topline .hide-mobile{display:none}
+  .brand{min-width:0}
+  .brandmark{font-size:36px}
+  .brandname{font-size:17px}
+  .navtools{gap:4px}
+  .smallbtn{padding:6px 8px}
+  .hero-grid{grid-template-columns:115px 1fr;gap:13px;min-height:260px}
+  .hero-person{height:245px}
+  .hero-person:before{inset:14px 4px 0}
+  .hero-person img{width:calc(100% - 14px);height:224px}
+  .hero-copy{padding:35px 0 30px}
+  .script{font-size:21px}
+  .hero h1{font-size:37px;letter-spacing:-1px}
+  .hero-role{font-size:13px}
+  .hero-quote{font-size:14px}
+  .hero-actions{gap:7px;margin-top:12px}
+  .btn-gold,.btn-outline{padding:8px 11px;font-size:11px}
+  .ornament{width:20px;opacity:.25}
+  .temple{width:200px;height:170px;right:0;opacity:.13}
+  .intro-grid{grid-template-columns:1fr}
+  .project-grid{grid-template-columns:repeat(2,1fr)}
+  .project{min-height:110px}
+  .three{grid-template-columns:1fr}
+  .service-grid{grid-template-columns:repeat(2,1fr)}
+  .contactgrid{grid-template-columns:1fr;gap:14px}
+  .section{padding-top:34px}
+  .panel-title{font-size:16px}
+  .cert-grid{grid-template-columns:1fr}
+  .modal-meta-grid,.cv-poster-grid{grid-template-columns:1fr}
+  .modal-list{columns:1}
+}
+@media print{
+  .topline,.topnav,.hero-actions,.contactband,footer,.modal-backdrop{display:none!important}
+  body{background:#fff;color:#111}
+  .hero{background:#fff;color:#111;min-height:0}
+  .hero-grid{min-height:0;grid-template-columns:160px 1fr}
+  .hero-person{height:190px}
+  .hero-person img{height:180px}
+  .hero-copy{padding:15px}
+  .hero h1,.hero-quote{color:#111}
+  .hero-role,.script{color:#8a641e}
+  .intro-grid{grid-template-columns:repeat(2,1fr)}
+  .work-layout{grid-template-columns:1fr}
+  .project-grid{grid-template-columns:repeat(3,1fr)}
+  .service-panel{display:none}
+  .panel,.info-card{box-shadow:none;break-inside:avoid}
+  .section{padding:20px 0}
+}
 </style>
 </head>
 <body>
+<!-- Top Contact Bar -->
 <div class="topline"><div class="wrap">
-<span>📍 Sleman, DI Yogyakarta</span><span>✉ <a href="mailto:latifsafruddin2222@gmail.com">latifsafruddin2222@gmail.com</a></span><span>☎ <a href="tel:+628551236277">0855-1236-277</a> / <a href="tel:+6285878976277">0858-7897-6277</a></span><span class="hide-mobile">| Digital Creator & AI Consultant</span>
+<span>📍 Sleman, DI Yogyakarta</span>
+<span>✉ <a href="mailto:latifsafruddin@gmail.com">latifsafruddin@gmail.com</a></span>
+<span>☎ <a href="tel:+628551236277">0855-1236-277</a> / <a href="tel:+6285878976277">0858-7897-6277</a></span>
+<span class="hide-mobile">| Digital Creator & AI Consultant</span>
 </div></div>
+
+<!-- Sticky Navigation Header -->
 <header class="topnav"><div class="wrap navrow">
 <a class="brand" href="#beranda"><span class="brandmark">LS</span><span class="brandname">Latif Safruddin<small>Digital Creator & AI Consultant</small></span></a>
 <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
 <nav class="navlinks" id="navLinks">
-<a class="active" href="#beranda" data-i18n="home">⌂ Beranda</a><a href="#tentang" data-i18n="about">♙ Tentang Saya</a><a href="#riwayat" data-i18n="resume">▤ Riwayat Hidup</a><a href="#portofolio" data-i18n="portfolio">▧ Portofolio</a><a href="#layanan" data-i18n="services">⚙ Layanan</a><a href="#artikel" data-i18n="articles">▤ Artikel</a><a href="#galeri" data-i18n="gallery">▣ Galeri</a><a href="#kontak" data-i18n="contact">✉ Kontak</a>
+<a class="active" href="#beranda" data-i18n="home">⌂ Beranda</a>
+<a href="#tentang" data-i18n="about">♙ Tentang Saya</a>
+<a href="#riwayat" data-i18n="resume">▤ Riwayat Hidup</a>
+<a href="#sertifikat" data-i18n="certNav">🏅 Sertifikat</a>
+<a href="#portofolio" data-i18n="portfolio">▧ Portofolio</a>
+<a href="#layanan" data-i18n="services">⚙ Layanan</a>
+<a href="#artikel" data-i18n="articles">▤ Artikel</a>
+<a href="#galeri" data-i18n="gallery">▣ Galeri</a>
+<a href="#kontak" data-i18n="contact">✉ Kontak</a>
 </nav>
-<div class="navtools"><button class="smallbtn on" id="idBtn">🇮🇩 ID</button><button class="smallbtn" id="enBtn">🇬🇧 EN</button><button class="smallbtn" id="themeBtn" aria-label="Tema">☾ / ☀</button></div>
-<a class="download" href="assets/daftar-riwayat-latif-safruddin.pdf" download>⬇ Download CV</a>
+<div class="navtools">
+<button class="smallbtn on" id="idBtn">🇮🇩 ID</button>
+<button class="smallbtn" id="enBtn">🇬🇧 EN</button>
+<button class="smallbtn" id="themeBtn" aria-label="Tema">☾ / ☀</button>
+</div>
+<a class="download" href="#riwayat" data-i18n="cvBtn">▤ Ringkasan CV</a>
 </div></header>
+
+<!-- Hero Banner -->
 <section class="hero" id="beranda">
 <div class="ornament left"></div><div class="ornament right"></div>
 <div class="temple" aria-hidden="true"><svg viewBox="0 0 400 300"><path d="M20 290h360v10H20zM50 285l25-25h250l25 25zM85 260l18-22h194l18 22zM105 238l18-22h154l18 22zM125 216l13-24h124l13 24zM145 192l10-22h90l10 22zM165 170l8-22h54l8 22zM180 148l7-24h26l7 24zM190 124l10-30 10 30zM35 285l-9-38 14-16 8 54zM352 285l9-38-14-16-8 54zM70 238l-8-35 13-13 10 48zM330 238l8-35-13-13-10 48z"/></svg></div>
 <div class="wrap hero-grid">
-<div class="hero-person"><img src="assets/latif-safruddin.webp" alt="Foto profil Latif Safruddin"></div>
-<div class="hero-copy"><p class="script" data-i18n="greeting">Assalamu’alaikum...</p><h1>Latif Safruddin</h1><p class="hero-role" data-i18n="role">Digital Creator, AI Consultant & Pengembang Web</p><p class="hero-quote" data-i18n="quote">“Bersama Teknologi, Kita Bangun Masyarakat yang Lebih Baik”</p><div class="hero-actions"><a class="btn-gold" href="#tentang" data-i18n="aboutBtn">♟ Tentang Saya →</a><a class="btn-outline" href="#portofolio" data-i18n="portfolioBtn">▣ Lihat Portofolio →</a></div></div>
+<div class="hero-person"><img src="LATIF 4X6 MERAH.png" alt="Foto profil resmi Latif Safruddin" onerror="if(this.dataset.fallback!=='1'){this.dataset.fallback='1';this.src='assets/latif-safruddin.webp';}else{this.onerror=null;this.src='https://placehold.co/330x335/0b2a52/ffe29a?text=Latif+Safruddin';}"></div>
+<div class="hero-copy">
+<p class="script" data-i18n="greeting">Assalamu’alaikum...</p>
+<h1>Latif Safruddin</h1>
+<p class="hero-role" data-i18n="role">Digital Creator, AI Consultant & Pengembang Web</p>
+<p class="hero-quote" data-i18n="quote">“Bersama Teknologi, Kita Bangun Masyarakat yang Lebih Baik”</p>
+<div class="hero-actions">
+<a class="btn-gold" href="#tentang" data-i18n="aboutBtn">♟ Tentang Saya →</a>
+<a class="btn-outline" href="#portofolio" data-i18n="portfolioBtn">▣ Lihat Portofolio →</a>
+</div>
+</div>
 <div class="hero-motto" data-i18n="motto">Teknologi untuk Semua,<br><span>Masa Depan untuk Bersama.</span></div>
 </div></section>
 
 <main class="wrap">
+<!-- 4-Column Intro Grid -->
 <div class="intro-grid" id="tentang">
 <article class="panel"><h2 class="panel-title">👤 <span data-i18n="shortProfile">Profil Singkat</span></h2><div class="panel-body profile-mini"><p data-i18n="bio">Saya Latif Safruddin, lahir di Jepara, 24 Desember 1978. Lulusan S1 Ekonomi Manajemen Universitas Muhammadiyah Surakarta (20 Maret 2004). Aktif di bidang sosial, pendidikan, dan digitalisasi masyarakat.</p><a class="textlink" href="#riwayat" data-i18n="readMore">Selengkapnya tentang saya →</a></div></article>
 <article class="panel"><h2 class="panel-title">💼 <span data-i18n="professional">Pengalaman Profesional</span></h2><div class="panel-body"><ul class="timeline-list"><li><b>2012 – 2019:</b> <span data-i18n="job1">Fasilitator Kelurahan, Korkot PNPM Kotaku Klaten</span></li><li><b>2019 – 2022:</b> <span data-i18n="job2">Owner Bengkel Modifikasi Motor</span></li><li><b>2023 – Sekarang:</b> <span data-i18n="job3">Founder PT Web Digital Marketing</span></li></ul></div></article>
@@ -96,6 +329,7 @@ footer{background:#031329;color:#b9c6d6;text-align:center;padding:14px;font-size
 <article class="panel"><h2 class="panel-title">⭐ <span data-i18n="skills">Keahlian Utama</span></h2><div class="panel-body"><ul class="checklist"><li>AI & Digital Innovation</li><li>Web & Aplikasi</li><li>Digital Marketing</li><li data-i18n="skill4">Pemberdayaan Masyarakat</li><li>Content Creator</li></ul></div></article>
 </div>
 
+<!-- Portfolio & Professional Services -->
 <div class="work-layout" id="portofolio">
 <section class="work-panel"><div class="work-head"><h2>💎 <span data-i18n="portfolioTitle">Portofolio & Karya Unggulan</span></h2><a href="#semua-karya" data-i18n="allPortfolio">Lihat Semua Portofolio →</a></div>
 <div class="project-grid" id="semua-karya">
@@ -115,203 +349,334 @@ footer{background:#031329;color:#b9c6d6;text-align:center;padding:14px;font-size
 <aside class="service-panel" id="layanan"><h2>🚀 <span data-i18n="professionalServices">Layanan Profesional</span></h2><ul><li data-i18n="svc1">Konsultan AI & Digitalisasi</li><li data-i18n="svc2">Pengembangan Website & Aplikasi</li><li data-i18n="svc3">Digital Marketing & Branding</li><li data-i18n="svc4">Pelatihan AI & Konten Digital</li><li data-i18n="svc5">Pemberdayaan Masyarakat</li></ul><a href="https://wa.me/628551236277" target="_blank" rel="noopener" data-i18n="contactUs">☏ Hubungi Kami →</a></aside>
 </div>
 
+<!-- Resume Section + Compact CV Poster & Certificates -->
 <section class="section" id="riwayat"><div class="section-heading"><span class="kicker" data-i18n="resumeKicker">Curriculum Vitae</span><h2 data-i18n="resumeTitle">Riwayat Hidup & Pengalaman</h2><p data-i18n="resumeDesc">Perjalanan profesional, pendidikan, dan kontribusi sosial.</p></div>
 <div class="three">
-<article class="info-card"><h3>🎓 <span data-i18n="education">Pendidikan</span></h3><p>S1 Ekonomi Manajemen Perusahaan<br>Universitas Muhammadiyah Surakarta<br>Lulus 20 Maret 2004</p></article>
+<article class="info-card"><h3>🎓 <span data-i18n="education">Pendidikan</span></h3><p>S1 Ekonomi Manajemen<br>Universitas Muhammadiyah Surakarta<br>20 Maret 2004</p></article>
 <article class="info-card"><h3>💼 <span data-i18n="career">Karier Profesional</span></h3><p>Fasilitator Kelurahan / Korkot PNPM Kotaku Klaten (2012–2019). Owner Bengkel Modifikasi Motor (2019–2022). Founder PT Web Digital Marketing (2023–sekarang).</p></article>
-<article class="info-card"><h3>🤝 <span data-i18n="community">Organisasi & Pengabdian</span></h3><p>Sekretaris BPD Desa Sumberejo (2013–2026), Sekretaris Forum BPD Klaten Selatan (2013–2026), serta Sekretaris R3M Klaten (2020–sekarang).</p></article>
+<article class="info-card"><h3>🤝 <span data-i18n="community">Organisasi & Pengabdian</span></h3><p>Sekretaris BPD Desa Sumberejo, Sekretaris Forum BPD Klaten Selatan, serta relawan dan penggerak kegiatan sosial kemasyarakatan.</p></article>
 </div>
 
-<!-- Poster CV Ringkas & Kartu Sertifikat Kecil -->
-<div class="doc-showcase">
-<div class="mini-poster" onclick="openDoc('poster')" role="button" tabindex="0" aria-label="Buka detail Poster Daftar Riwayat Hidup">
-<div class="mini-poster-frame">
-<div class="mini-poster-badge">Daftar Riwayat Hidup</div>
-<div class="mini-poster-avatar">LS</div>
-<div>
-<div class="mini-poster-title">LATIF SAFRUDDIN, S.E.</div>
-<div class="mini-poster-sub">Penggerak Sosial • Pemerhati Desa • Digital Creator • AI Consultant</div>
-</div>
-<div class="mini-poster-lines">
-• Jepara, 24 Des 1978<br>
-• S1 Ekonomi Manajemen UMS<br>
-• Sleman, DI Yogyakarta
-</div>
-</div>
-<span class="mini-poster-cta">🔍 Poster CV (Klik Detail)</span>
+<!-- Compact CV Poster Thumbnail + 4 Compact Certificates -->
+<div class="compact-showcase" id="sertifikat">
+  <button type="button" class="cv-thumb-card" id="openCvPosterBtn" aria-label="Perbesar Poster Daftar Riwayat Hidup">
+    <div class="cv-mini-sheet">
+      <div class="cv-mini-top">
+        <div class="mini-poster-avatar">
+          <img src="LATIF 4X6 MERAH.png" alt="Foto Latif Safruddin" onerror="if(this.dataset.fallback!=='1'){this.dataset.fallback='1';this.src='assets/latif-safruddin.webp';}else{this.onerror=null;this.src='https://placehold.co/92x112/b91c1c/ffe29a?text=LS';}">
+        </div>
+        <div>
+          <span class="cv-mini-badge">POSTER CV</span>
+          <h4>Latif Safruddin, S.E.</h4>
+        </div>
+      </div>
+      <p>Jepara, 24 Des 1978 • S1 Ekonomi Manajemen UMS • Sleman, DIY • 12 Ekosistem Digital.</p>
+    </div>
+    <div class="cv-thumb-foot">
+      <span data-i18n="viewPoster">🔍 Klik Perbesar Poster</span>
+      <span>↗</span>
+    </div>
+  </button>
+
+  <div class="cert-box">
+    <div class="cert-box-head">
+      <h3>🏅 <span data-i18n="certTitle">Sertifikat & Pelatihan</span></h3>
+      <span data-i18n="certHint">Klik kartu sertifikat untuk melihat detail nomor & daftar materi</span>
+    </div>
+    <div class="cert-grid">
+      <button type="button" class="cert-card" style="--c-accent:#e1251b" data-cert="0">
+        <div>
+          <span class="cert-tag">4 Mei 2023</span>
+          <h4>Webinar Desa Digital Batch 4</h4>
+          <p>SimpelDesa / Digital Telkom Smart Village Indonesia</p>
+        </div>
+        <div class="cert-meta"><span>PADes & Transaksi Digital</span><span>Detail ↗</span></div>
+      </button>
+
+      <button type="button" class="cert-card" style="--c-accent:#1a5ca8" data-cert="1">
+        <div>
+          <span class="cert-tag">4 Januari 2024</span>
+          <h4>New Era Leadership Ultimate Talk</h4>
+          <p>Universitas Muhammadiyah Surakarta & IKA UMS</p>
+        </div>
+        <div class="cert-meta"><span>Seminar Nasional</span><span>Detail ↗</span></div>
+      </button>
+
+      <button type="button" class="cert-card" style="--c-accent:#c82333" data-cert="2">
+        <div>
+          <span class="cert-tag">2–13 Maret 2026</span>
+          <h4>Festival Merdeka Berinovasi 2026</h4>
+          <p>Solo Techno Incubator / Solo Technopark</p>
+        </div>
+        <div class="cert-meta"><span>7 Materi Webinar</span><span>Detail ↗</span></div>
+      </button>
+
+      <button type="button" class="cert-card" style="--c-accent:#168f63" data-cert="3">
+        <div>
+          <span class="cert-tag">2–4 Juni 2026</span>
+          <h4>Bimtek Content Creator Digital Batch 2</h4>
+          <p>Dinas Pariwisata Daerah Istimewa Yogyakarta</p>
+        </div>
+        <div class="cert-meta"><span>16 Materi • 15 JP</span><span>Detail ↗</span></div>
+      </button>
+    </div>
+  </div>
 </div>
 
-<div class="cert-box">
-<div class="cert-box-head">
-<h3>🏅 <span data-i18n="certTitle">Sertifikat & Pelatihan Terverifikasi</span></h3>
-<span data-i18n="certHint">Klik kartu kecil untuk melihat detail sertifikat & materi</span>
-</div>
-<div class="cert-grid">
-<div class="cert-card" style="--accent:#1677b8" onclick="openDoc('cert1')" role="button" tabindex="0">
-<div>
-<span class="cert-tag">4 Mei 2023 • Telkom / SimpelDesa</span>
-<h4>Webinar Desa Digital Batch 4</h4>
-<p>“Solusi Meningkatkan PADes melalui Transaksi Digital”</p>
-</div>
-<div class="cert-foot"><span>Peserta</span><span>Detail →</span></div>
-</div>
-
-<div class="cert-card" style="--accent:#1c4e9c" onclick="openDoc('cert2')" role="button" tabindex="0">
-<div>
-<span class="cert-tag">04 Januari 2024 • IKA UMS</span>
-<h4>Seminar Leadership Nasional</h4>
-<p>“New Era Leadership Ultimate Talk” (No. 003/IV.TU/PP.IKA/I/2024)</p>
-</div>
-<div class="cert-foot"><span>Peserta</span><span>Detail →</span></div>
-</div>
-
-<div class="cert-card" style="--accent:#c82333" onclick="openDoc('cert3')" role="button" tabindex="0">
-<div>
-<span class="cert-tag">2–13 Maret 2026 • Solo Technopark</span>
-<h4>Festival Merdeka Berinovasi 2026</h4>
-<p>Solo Techno Incubator • 7 Materi Webinar (AI Agent, Cyber Security, dll.)</p>
-</div>
-<div class="cert-foot"><span>Peserta • 7 Materi</span><span>Detail →</span></div>
-</div>
-
-<div class="cert-card" style="--accent:#0f7a5c" onclick="openDoc('cert4')" role="button" tabindex="0">
-<div>
-<span class="cert-tag">2–4 Juni 2026 • Dinas Pariwisata DIY</span>
-<h4>Bimtek Content Creator Digital Batch 2</h4>
-<p>15 Jam Pelatihan (JP) • 16 Materi Produksi, Affiliate & Monetisasi</p>
-</div>
-<div class="cert-foot"><span>15 JP • 16 Materi</span><span>Detail →</span></div>
-</div>
-</div>
-</div>
-</div>
-
-<p style="text-align:center;margin-top:18px"><a class="btn-gold" href="assets/daftar-riwayat-latif-safruddin.pdf" download>⬇ Download Daftar Riwayat Hidup (PDF)</a> <button class="btn-outline" style="background:var(--navy)" onclick="window.print()" data-i18n="print">Cetak halaman / Simpan PDF</button></p>
+<p style="text-align:center;margin-top:18px">
+<button type="button" class="btn-outline" style="background:var(--navy);cursor:pointer" onclick="window.print()" data-i18n="print">Cetak halaman / Simpan PDF</button>
+</p>
 </section>
 
+<!-- Articles Section -->
 <section class="section" id="artikel"><div class="section-heading"><span class="kicker">Knowledge & Inspiration</span><h2 data-i18n="articleTitle">Artikel & Wawasan</h2><p data-i18n="articleDesc">Gagasan tentang AI, transformasi digital, pendidikan, dan pemberdayaan.</p></div><div class="three">
 <article class="info-card"><h3>🤖 AI untuk Produktivitas</h3><p data-i18n="article1">Memanfaatkan kecerdasan artifisial sebagai alat bantu belajar, berkarya, dan mengembangkan usaha.</p><a class="textlink" href="https://latifsafruddinia.web.id/" target="_blank" rel="noopener">Jelajahi LatifSafruddin AI →</a></article>
 <article class="info-card"><h3>🌐 Digitalisasi Masyarakat</h3><p data-i18n="article2">Mendorong akses teknologi, literasi digital, dan kesempatan berkarya yang lebih inklusif.</p><a class="textlink" href="http://jasalatifsafruddin.web.id/#tentang" target="_blank" rel="noopener">Pelajari inisiatif →</a></article>
 <article class="info-card"><h3>📚 Literasi & Penerbitan</h3><p data-i18n="article3">Menyebarkan pengetahuan dan inspirasi melalui buku, e-book, serta konten edukatif.</p><a class="textlink" href="http://ceritakitapublisher.my.id/" target="_blank" rel="noopener">Kunjungi penerbit →</a></article>
 </div></section>
 
+<!-- Gallery Section -->
 <section class="section" id="galeri"><div class="section-heading"><span class="kicker">Selected Activities</span><h2 data-i18n="galleryTitle">Galeri Kegiatan & Karya</h2><p data-i18n="galleryDesc">Ruang dokumentasi karya digital, pelatihan, dan aktivitas pemberdayaan.</p></div><div class="service-grid">
 <div class="service-tile"><div class="ico">🧠</div><h3>AI & Digital Innovation</h3><p>Eksplorasi dan pengembangan teknologi.</p></div><div class="service-tile"><div class="ico">🎥</div><h3>Content Creation</h3><p>Video, desain, dan media kreatif.</p></div><div class="service-tile"><div class="ico">🎓</div><h3>Pelatihan & Edukasi</h3><p>Literasi digital dan praktik AI.</p></div><div class="service-tile"><div class="ico">🤲</div><h3>Sosial & Pemberdayaan</h3><p>Kolaborasi untuk masyarakat.</p></div>
 </div></section>
 </main>
 
-<!-- Modal Detail Poster & Sertifikat -->
-<div class="doc-modal" id="docModal" onclick="if(event.target===this)closeDoc()">
-<div class="doc-dialog" role="dialog" aria-modal="true" aria-labelledby="docTitle">
-<button class="doc-close" onclick="closeDoc()">✕ Tutup</button>
-<h3 id="docTitle"></h3>
-<div class="doc-meta" id="docMeta"></div>
-<div id="docBody"></div>
-</div>
-</div>
-
+<!-- Contact Band & Footer -->
 <section class="contactband" id="kontak"><div class="wrap contactgrid">
-<div><h3 data-i18n="follow">Ikuti Saya di Media Sosial</h3><div class="socials"><a href="https://www.youtube.com/@latifsafruddinAI" target="_blank" rel="noopener" title="YouTube @latifsafruddinAI">▶</a><a href="https://www.facebook.com/ptwebdigitalmarketing" target="_blank" rel="noopener" title="Facebook">f</a><a href="https://www.instagram.com/jasakelola_medsos/" target="_blank" rel="noopener" title="Instagram">◎</a><a href="https://lynk.id/latifsafruddin" target="_blank" rel="noopener" title="Lynk.id">in</a><a href="https://latifsafruddin.my.id/" target="_blank" rel="noopener" title="Website">🌐</a></div></div>
+<div><h3 data-i18n="follow">Ikuti Saya di Media Sosial</h3><div class="socials"><a href="https://www.youtube.com/@latifsafruddinAI" target="_blank" rel="noopener" title="YouTube @latifsafruddinAI">▶</a><a href="https://www.facebook.com/ptwebdigitalmarketing" target="_blank" rel="noopener" title="Facebook">f</a><a href="https://latifsafruddin.my.id/" target="_blank" rel="noopener" title="Instagram & Profil">◎</a><a href="https://ptwebdigitalmarketing.my.id/" target="_blank" rel="noopener" title="PT Web Digital Marketing">in</a><a href="https://latifsafruddin.my.id/" target="_blank" rel="noopener" title="Website Resmi">🌐</a></div></div>
 <div><h3 style="font:italic 700 23px Georgia,serif;text-align:center" data-i18n="footerQuote">“Berbagi Ilmu, Berkarya Nyata,<br>Membangun Masa Depan”</h3></div>
-<div><h3 data-i18n="contactInfo">Informasi Kontak</h3><a href="https://wa.me/628551236277">🟢 0855-1236-277 / 0858-7897-6277</a><a href="mailto:latifsafruddin2222@gmail.com">✉ latifsafruddin2222@gmail.com</a><a href="https://maps.google.com/?q=Sleman+Yogyakarta" target="_blank" rel="noopener">📍 Sleman, DI Yogyakarta</a></div>
+<div><h3 data-i18n="contactInfo">Informasi Kontak</h3><a href="https://wa.me/628551236277">🟢 0855-1236-277 / 0858-7897-6277</a><a href="mailto:latifsafruddin@gmail.com">✉ latifsafruddin@gmail.com</a><a href="https://maps.google.com/?q=Sleman+Yogyakarta" target="_blank" rel="noopener">📍 Sleman, DI Yogyakarta</a></div>
 </div></section>
 <footer>© <span id="year"></span> Latif Safruddin • AI • Kreativitas • Digital • Solusi<br><span data-i18n="footerText">Dibangun dengan semangat inovasi dan pemberdayaan.</span></footer>
-<script>
-const docs={
-poster:{
-title:"Poster Daftar Riwayat Hidup — Latif Safruddin, S.E.",
-meta:"Penggerak Sosial • Pemerhati Desa • Digital Creator • AI Consultant",
-body:`<ul class="doc-list">
-<li><b>Tempat, Tanggal Lahir:</b> Jepara, 24 Desember 1978</li>
-<li><b>Pendidikan:</b> S1 Ekonomi Manajemen Perusahaan, Universitas Muhammadiyah Surakarta (Lulus 20 Maret 2004)</li>
-<li><b>Domisili:</b> Sleman, DI Yogyakarta</li>
-<li><b>Pengalaman Profesional:</b>
-  <ul>
-    <li><b>2012–2019:</b> Fasilitator Kelurahan, Korkot PNPM Kotaku Klaten (Kecamatan Juwiring dan Jogonalan).</li>
-    <li><b>2019–2022:</b> Owner Bengkel Modifikasi Motor (renovasi bodi motor dan modifikasi/cat motor).</li>
-    <li><b>2023–Sekarang:</b> Founder PT Web Digital Marketing (pengembangan website, teknologi AI, media sosial, dan video AI).</li>
-  </ul>
-</li>
-<li><b>Pengalaman Organisasi:</b>
-  <ul>
-    <li><b>2013–2026:</b> Sekretaris BPD Desa Sumberejo (administrasi, laporan BPD, dan website BPD).</li>
-    <li><b>2013–2026:</b> Sekretaris Forum BPD Klaten Selatan (administrasi forum, notulensi, rapat, dan fasilitasi kegiatan).</li>
-    <li><b>2020–Sekarang:</b> Sekretaris R3M Klaten (Relawan Resik-Resik Masjid).</li>
-  </ul>
-</li>
-<li><b>Keahlian Utama:</b> Pemberdayaan sosial masyarakat & fasilitasi desa, penulisan artikel & gagasan, website, aplikasi, AI, digital marketing, media sosial, dan video AI.</li>
-</ul>`
-},
-cert1:{
-title:"Sertifikat Webinar Desa Digital Batch 4",
-meta:"Penyelenggara: SimpelDesa • Digital Telkom • Smart Village Indonesia • 4 Mei 2023",
-body:`<p style="font-size:13.5px;margin:0 0 8px">Diberikan kepada <b>Latif Safruddin</b> atas partisipasi sebagai peserta dalam <b>Webinar Desa Digital Batch 4</b> dengan tema <i>“Solusi Meningkatkan PADes melalui Transaksi Digital”</i>.</p>
-<p style="font-size:12.5px;color:var(--muted);margin:0">Disahkan pada Kamis, 4 Mei 2023 oleh Project Manager (Beni Bunyamin).</p>`
-},
-cert2:{
-title:"Certificate of Participation — Seminar Leadership Nasional",
-meta:"Penyelenggara: Universitas Muhammadiyah Surakarta (UMS) & Ikatan Alumni UMS • 04 Januari 2024",
-body:`<p style="font-size:13.5px;margin:0 0 8px">Nomor: <b>003/IV.TU/PP.IKA/I/2024</b></p>
-<p style="font-size:13.5px;margin:0 0 8px">Diberikan kepada <b>Latif Safruddin</b> atas partisipasinya pada Seminar Leadership Nasional berjudul <i>“New Era Leadership Ultimate Talk”</i> pada tanggal 04 Januari 2024.</p>
-<p style="font-size:12.5px;color:var(--muted);margin:0">Ditandatangani oleh Dr. M. Aditya Warman, S.Psi., M.B.A. dan Agus Nur Soleh, S.E.</p>`
-},
-cert3:{
-title:"Sertifikat Apresiasi — Festival Merdeka Berinovasi 2026",
-meta:"Penyelenggara: Solo Techno Incubator (Solo Technopark) • 2 s.d. 13 Maret 2026",
-body:`<p style="font-size:13.5px;margin:0 0 8px">Nomor: <b>023/IBT-STP/FMB/VIII/2026</b> — Diberikan kepada <b>Latif Safruddin</b> sebagai Peserta <i>“Festival Merdeka Berinovasi 2026”</i> dalam rangka menyemarakkan Ramadhan 1447 H (disahkan oleh Abednego Danu Setyawan & Yudit Cahyantoro, NS, S.T., M.T.).</p>
-<table class="doc-table"><thead><tr><th>No</th><th>Judul Materi</th><th>Jam Webinar</th></tr></thead><tbody>
-<tr><td>1</td><td>Project Kerjasama</td><td>60 menit / 1 JP</td></tr>
-<tr><td>2</td><td>AI Agent</td><td>60 menit / 1 JP</td></tr>
-<tr><td>3</td><td>Cyber Security</td><td>60 menit / 1 JP</td></tr>
-<tr><td>4</td><td>Remote Work</td><td>-</td></tr>
-<tr><td>5</td><td>Digital Marketing</td><td>60 menit / 1 JP</td></tr>
-<tr><td>6</td><td>Kewirausahaan</td><td>-</td></tr>
-<tr><td>7</td><td>Project Management</td><td>-</td></tr>
-</tbody></table>`
-},
-cert4:{
-title:"Sertifikat Bimtek Content Creator Digital — Batch 2",
-meta:"Penyelenggara: Dinas Pariwisata Daerah Istimewa Yogyakarta • 2–4 Juni 2026 (15 JP)",
-body:`<p style="font-size:13.5px;margin:0 0 8px">Nomor: <b>B/500.13/2946/D1/262105KAFG1TPI</b> — Diberikan kepada <b>Latif Safruddin</b> atas partisipasinya sebagai Peserta pada <i>Bimtek Content Creator Digital - Batch 2</i> selama <b>15 Jam Pelatihan (JP)</b> di Aula Dinas Pariwisata DIY (disahkan oleh Kepala Dinas Pariwisata DIY, Drs. Imam Pratanadi, M.T.).</p>
-<table class="doc-table"><thead><tr><th>No</th><th>Materi Pelatihan</th><th>JP</th></tr></thead><tbody>
-<tr><td>1</td><td>Konten final siap publikasi (affiliate & non-affiliate), strategi distribusi & draft media kit</td><td>1 JP</td></tr>
-<tr><td>2</td><td>Praktik Workshop 3: Publikasi & Simulasi Monetisasi</td><td>1 JP</td></tr>
-<tr><td>3</td><td>Monetisasi</td><td>1 JP</td></tr>
-<tr><td>4</td><td>Affiliate on TikTok</td><td>1 JP</td></tr>
-<tr><td>5</td><td>Paparan Kebijakan DPRD DIY: Peran Pemerintah Daerah dalam Penguatan Ekonomi Kreatif</td><td>1 JP</td></tr>
-<tr><td>6</td><td>Draft ide & script konten, VT (video original dengan voice over & editing) serta evaluasi VT</td><td>1 JP</td></tr>
-<tr><td>7</td><td>Workshop: Praktek membuat 1 konten video endorsement dari brand</td><td>1 JP</td></tr>
-<tr><td>8</td><td>Sustainability - Konsistensi & Mental Resilience is the key</td><td>0.75 JP</td></tr>
-<tr><td>9</td><td>The business side: menjemput kerjasama dengan brand (ratecard, negosiasi, pitching)</td><td>0.75 JP</td></tr>
-<tr><td>10</td><td>Creative Ideation & Content Planning ala Content Creator Professional</td><td>1 JP</td></tr>
-<tr><td>11</td><td>Teknik meningkatkan engagement (hook, CTA, interaksi)</td><td>1 JP</td></tr>
-<tr><td>12</td><td>Praktik Penyusunan Struktur konten dan basic editing, voice over basic</td><td>1 JP</td></tr>
-<tr><td>13</td><td>Editing Konten Digital</td><td>1 JP</td></tr>
-<tr><td>14</td><td>Teknik Produksi Konten Digital</td><td>1 JP</td></tr>
-<tr><td>15</td><td>Strategi Engagement & Growth</td><td>1 JP</td></tr>
-<tr><td>16</td><td>Ekosistem Content Creator & Tren Digital</td><td>0.5 JP</td></tr>
-</tbody></table>`
-}
-};
-function openDoc(key){const d=docs[key];if(!d)return;document.getElementById("docTitle").textContent=d.title;document.getElementById("docMeta").textContent=d.meta;document.getElementById("docBody").innerHTML=d.body;document.getElementById("docModal").classList.add("open")}
-function closeDoc(){document.getElementById("docModal").classList.remove("open")}
-document.addEventListener("keydown",e=>{if(e.key==="Escape")closeDoc()});
 
-const dict={
-en:{
-home:"⌂ Home",about:"♙ About Me",resume:"▤ Resume",portfolio:"▧ Portfolio",services:"⚙ Services",articles:"▤ Articles",gallery:"▣ Gallery",contact:"✉ Contact",
-greeting:"Assalamu’alaikum...",role:"Digital Creator, AI Consultant & Web Developer",quote:"“Together with Technology, We Build a Better Community”",motto:"Technology for Everyone,<br><span>A Shared Future for All.</span>",aboutBtn:"♟ About Me →",portfolioBtn:"▣ View Portfolio →",
-shortProfile:"Brief Profile",bio:"I am Latif Safruddin, born in Jepara on 24 December 1978. I hold a Bachelor's degree in Management Economics from Universitas Muhammadiyah Surakarta (20 March 2004). Active in social initiatives, education, and community digitalization.",readMore:"Read more about me →",professional:"Professional Experience",job1:"Urban Village Facilitator, PNPM Kotaku Klaten Coordinator",job2:"Motorcycle Modification Workshop Owner",job3:"Founder of PT Web Digital Marketing",organization:"Organizational Experience",org1:"Secretary, Sumberejo Village Consultative Body (BPD)",org2:"Secretary, South Klaten BPD Forum",org3:"Secretary, R3M Klaten",skills:"Core Skills",skill4:"Community Empowerment",portfolioTitle:"Featured Portfolio & Projects",allPortfolio:"View All Projects →",professionalServices:"Professional Services",svc1:"AI Consulting & Digitalization",svc2:"Website & Application Development",svc3:"Digital Marketing & Branding",svc4:"AI & Digital Content Training",svc5:"Community Empowerment",contactUs:"☏ Contact Us →",
-resumeKicker:"Curriculum Vitae",resumeTitle:"Background & Experience",resumeDesc:"Professional journey, education, and community contribution.",education:"Education",career:"Professional Career",community:"Organization & Community Service",certTitle:"Verified Certificates & Training",certHint:"Click any compact card to view certificate details & syllabus",print:"Print page / Save PDF",articleTitle:"Articles & Insights",articleDesc:"Ideas on AI, digital transformation, education, and empowerment.",article1:"Using artificial intelligence to support learning, creativity, and business development.",article2:"Encouraging technology access, digital literacy, and inclusive opportunities.",article3:"Sharing knowledge and inspiration through books, e-books, and educational content.",galleryTitle:"Activities & Work Gallery",galleryDesc:"A showcase of digital work, training, and community empowerment.",follow:"Follow Me on Social Media",footerQuote:"“Share Knowledge, Create Real Impact,<br>Build the Future”",contactInfo:"Contact Information",footerText:"Built with a spirit of innovation and empowerment."
-},
-id:{}
+<!-- Lightbox Modal for Compact CV Poster & Certificate Details -->
+<div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3 id="detailModalTitle">Detail</h3>
+      <button type="button" class="close-modal" id="closeDetailModalBtn" aria-label="Tutup">✕</button>
+    </div>
+    <div id="detailModalBody"></div>
+  </div>
+</div>
+
+<script>
+const dict = {
+  en: {
+    home: "⌂ Home", about: "♙ About Me", resume: "▤ Resume", certNav: "🏅 Certificates", portfolio: "▧ Portfolio",
+    services: "⚙ Services", articles: "▤ Articles",
+    gallery: "▣ Gallery", contact: "✉ Contact", cvBtn: "▤ CV Summary",
+    greeting: "Assalamu’alaikum...", role: "Digital Creator, AI Consultant & Web Developer",
+    quote: "“Together with Technology, We Build a Better Community”",
+    motto: "Technology for Everyone,<br><span>A Shared Future for All.</span>",
+    aboutBtn: "♟ About Me →", portfolioBtn: "▣ View Portfolio →",
+    shortProfile: "Brief Profile",
+    bio: "I am Latif Safruddin, born in Jepara on 24 December 1978. I hold a Bachelor's degree in Management Economics from Universitas Muhammadiyah Surakarta (20 March 2004). Active in social initiatives, education, and community digitalization.",
+    readMore: "Read more about me →", professional: "Professional Experience",
+    job1: "Urban Village Facilitator, PNPM Kotaku Klaten Coordinator",
+    job2: "Motorcycle Modification Workshop Owner",
+    job3: "Founder of PT Web Digital Marketing",
+    organization: "Organizational Experience",
+    org1: "Secretary, Sumberejo Village Consultative Body (BPD)",
+    org2: "Secretary, South Klaten BPD Forum",
+    org3: "Secretary, R3M Klaten",
+    skills: "Core Skills", skill4: "Community Empowerment",
+    portfolioTitle: "Featured Portfolio & Projects", allPortfolio: "View All Projects →",
+    professionalServices: "Professional Services",
+    svc1: "AI Consulting & Digitalization", svc2: "Website & Application Development",
+    svc3: "Digital Marketing & Branding", svc4: "AI & Digital Content Training",
+    svc5: "Community Empowerment", contactUs: "☏ Contact Us →",
+    resumeKicker: "Curriculum Vitae", resumeTitle: "Background & Experience",
+    resumeDesc: "Professional journey, education, and community contribution.",
+    education: "Education", career: "Professional Career",
+    community: "Organization & Community Service", print: "Print page / Save PDF",
+    viewPoster: "🔍 Enlarge CV Poster",
+    certTitle: "Certificates & Training",
+    certHint: "Click any certificate card to view credential number & syllabus",
+    articleTitle: "Articles & Insights",
+    articleDesc: "Ideas on AI, digital transformation, education, and empowerment.",
+    article1: "Using artificial intelligence to support learning, creativity, and business development.",
+    article2: "Encouraging technology access, digital literacy, and inclusive opportunities.",
+    article3: "Sharing knowledge and inspiration through books, e-books, and educational content.",
+    galleryTitle: "Activities & Work Gallery",
+    galleryDesc: "A showcase of digital work, training, and community empowerment.",
+    follow: "Follow Me on Social Media",
+    footerQuote: "“Share Knowledge, Create Real Impact,<br>Build the Future”",
+    contactInfo: "Contact Information", footerText: "Built with a spirit of innovation and empowerment."
+  },
+  id: {}
 };
-const original={};document.querySelectorAll("[data-i18n]").forEach(el=>original[el.dataset.i18n]=el.innerHTML);
-function setLang(lang){document.documentElement.lang=lang;document.getElementById("idBtn").classList.toggle("on",lang==="id");document.getElementById("enBtn").classList.toggle("on",lang==="en");document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;el.innerHTML=lang==="en"?(dict.en[k]??original[k]):original[k]})}
-document.getElementById("idBtn").addEventListener("click",()=>setLang("id"));document.getElementById("enBtn").addEventListener("click",()=>setLang("en"));
-document.getElementById("themeBtn").addEventListener("click",()=>{document.documentElement.dataset.theme=document.documentElement.dataset.theme==="dark"?"light":"dark"});
-document.getElementById("menuToggle").addEventListener("click",()=>document.getElementById("navLinks").classList.toggle("open"));
-document.querySelectorAll("#navLinks a").forEach(a=>a.addEventListener("click",()=>document.getElementById("navLinks").classList.remove("open")));
-document.getElementById("year").textContent=new Date().getFullYear();
+
+const original = {};
+document.querySelectorAll("[data-i18n]").forEach(el => original[el.dataset.i18n] = el.innerHTML);
+
+function setLang(lang) {
+  document.documentElement.lang = lang;
+  document.getElementById("idBtn").classList.toggle("on", lang === "id");
+  document.getElementById("enBtn").classList.toggle("on", lang === "en");
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const k = el.dataset.i18n;
+    el.innerHTML = lang === "en" ? (dict.en[k] ?? original[k]) : original[k];
+  });
+}
+
+document.getElementById("idBtn").addEventListener("click", () => setLang("id"));
+document.getElementById("enBtn").addEventListener("click", () => setLang("en"));
+document.getElementById("themeBtn").addEventListener("click", () => {
+  document.documentElement.dataset.theme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+});
+document.getElementById("menuToggle").addEventListener("click", () => {
+  document.getElementById("navLinks").classList.toggle("open");
+});
+document.querySelectorAll("#navLinks a").forEach(a => {
+  a.addEventListener("click", () => document.getElementById("navLinks").classList.remove("open"));
+});
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// Certificate records & compact CV Poster lightbox data
+const certificates = [
+  {
+    badge: "Sertifikat Webinar Nasional",
+    title: "Webinar Desa Digital Batch 4 — “Solusi Meningkatkan PADes melalui Transaksi Digital”",
+    organizer: "SimpelDesa / Desa Digital • Smart Village Nusantara • Telkom Indonesia",
+    number: "Peserta Terdaftar (Batch 4)",
+    date: "Kamis, 4 Mei 2023",
+    signatory: "Beni Bunyamin (Project Manager)",
+    summary: "Partisipasi aktif sebagai peserta dalam pengembangan solusi peningkatan Pendapatan Asli Desa (PADes) melalui ekosistem transaksi digital desa.",
+    modules: []
+  },
+  {
+    badge: "Certificate of Participation",
+    title: "Seminar Leadership Nasional — “New Era Leadership Ultimate Talk”",
+    organizer: "Universitas Muhammadiyah Surakarta (UMS) & Ikatan Alumni UMS",
+    number: "003/IV.TU/PP.IKA/I/2024",
+    date: "04 Januari 2024",
+    signatory: "Dr. M. Aditya Warman, S.Psi., M.B.A & Agus Nur Soleh, S.E.",
+    summary: "Sertifikat partisipasi pada seminar kepemimpinan nasional yang diselenggarakan oleh Ikatan Alumni Universitas Muhammadiyah Surakarta.",
+    modules: []
+  },
+  {
+    badge: "Sertifikat Apresiasi Peserta",
+    title: "Festival Merdeka Berinovasi 2026 (Semarak Ramadhan 1447 H)",
+    organizer: "Solo Techno Incubator • Solo Technopark (BLUD Kawasan Sains & Teknologi)",
+    number: "023/IBT-STP/FMB/VIII/2026",
+    date: "2 s.d. 13 Maret 2026",
+    signatory: "Abednego Danu Setyawan & Yudit Cahyantoro, NS, S.T., M.T.",
+    summary: "Rangkaian webinar inovasi teknologi, kecerdasan artifisial, dan kewirausahaan digital dengan 7 materi utama:",
+    modules: [
+      "1. Project Kerjasama (60 menit / 1 JP)",
+      "2. AI Agent (60 menit / 1 JP)",
+      "3. Cyber Security (60 menit / 1 JP)",
+      "4. Remote Work",
+      "5. Digital Marketing (60 menit / 1 JP)",
+      "6. Kewirausahaan",
+      "7. Project Management"
+    ]
+  },
+  {
+    badge: "Sertifikat Bimtek • 15 Jam Pelatihan (JP)",
+    title: "Bimtek Content Creator Digital – Batch 2",
+    organizer: "Dinas Pariwisata Daerah Istimewa Yogyakarta (Visiting Jogja • EKRAF)",
+    number: "B/500.13/2946/D1/262105KAFG1TPI",
+    date: "Selasa, 2 Juni 2026 – Kamis, 4 Juni 2026 (Aula Dinas Pariwisata DIY)",
+    signatory: "Drs. Imam Pratanadi, M.T. (Kepala Dinas Pariwisata DIY)",
+    summary: "Pelatihan intensif kreator konten digital selama 15 Jam Pelatihan (JP) mencakup 16 materi:",
+    modules: [
+      "1. Konten final siap publikasi (affiliate & non-affiliate), distribusi & media kit (1 JP)",
+      "2. Praktik Workshop 3: Publikasi & Simulasi Monetisasi (1 JP)",
+      "3. Monetisasi (1 JP)",
+      "4. Affiliate on TikTok (1 JP)",
+      "5. Paparan Kebijakan DPRD DIY: Penguatan Ekonomi Kreatif (1 JP)",
+      "6. Draft ide & script konten, VT original dengan voice over & editing (1 JP)",
+      "7. Workshop: Konten video endorsement brand siap upload (1 JP)",
+      "8. Sustainability – Konsistensi & Mental Resilience is the key (0.75 JP)",
+      "9. The business side: ratecard, negosiasi & pitching brand (0.75 JP)",
+      "10. Creative Ideation & Content Planning ala Content Creator Professional (1 JP)",
+      "11. Teknik meningkatkan engagement: hook, CTA, interaksi (1 JP)",
+      "12. Praktik penyusunan struktur konten, basic editing & voice over (1 JP)",
+      "13. Editing Konten Digital (1 JP)",
+      "14. Teknik Produksi Konten Digital (1 JP)",
+      "15. Strategi Engagement & Growth (1 JP)",
+      "16. Ekosistem Content Creator & Tren Digital (0.5 JP)"
+    ]
+  }
+];
+
+const detailModal = document.getElementById("detailModal");
+const detailModalTitle = document.getElementById("detailModalTitle");
+const detailModalBody = document.getElementById("detailModalBody");
+
+function openModal(title, htmlContent) {
+  detailModalTitle.textContent = title;
+  detailModalBody.innerHTML = htmlContent;
+  detailModal.classList.add("open");
+}
+
+function closeModal() {
+  detailModal.classList.remove("open");
+}
+
+document.getElementById("closeDetailModalBtn").addEventListener("click", closeModal);
+detailModal.addEventListener("click", (e) => {
+  if (e.target === detailModal) closeModal();
+});
+
+// Open Compact CV Poster Lightbox
+document.getElementById("openCvPosterBtn").addEventListener("click", () => {
+  openModal("Poster Daftar Riwayat Hidup — Latif Safruddin, S.E.", `
+    <div class="cv-poster-full">
+      <div class="cv-poster-header">
+        <img class="cv-poster-photo" src="LATIF 4X6 MERAH.png" alt="Foto resmi Latif Safruddin, S.E." onerror="if(this.dataset.fallback!=='1'){this.dataset.fallback='1';this.src='assets/latif-safruddin.webp';}else{this.onerror=null;this.src='https://placehold.co/156x192/b91c1c/ffe29a?text=LS';}">
+        <div>
+          <span class="modal-badge">DAFTAR RIWAYAT HIDUP & EKOSISTEM DIGITAL</span>
+          <h4>LATIF SAFRUDDIN, S.E.</h4>
+          <p style="margin:0;font-size:12.5px;color:#ffd15e">Penggerak Sosial • Pemerhati Desa • Digital Creator • AI Consultant</p>
+        </div>
+      </div>
+      <p style="margin:8px 0 0;font-size:12px;color:#dce6f5">Lahir di Jepara, 24 Desember 1978 • S1 Ekonomi Manajemen Perusahaan, Universitas Muhammadiyah Surakarta (Lulus 20 Maret 2004) • Domisili Sleman, DI Yogyakarta</p>
+      <div class="cv-poster-grid">
+        <div class="cv-poster-box">
+          <strong>Pengalaman Profesional</strong>
+          <div>• <b>2012–2019:</b> Fasilitator Kelurahan, Korkot PNPM Kotaku Klaten (Kec. Juwiring & Jogonalan)</div>
+          <div>• <b>2019–2022:</b> Owner Bengkel Modifikasi Motor</div>
+          <div>• <b>2023–Sekarang:</b> Founder PT Web Digital Marketing</div>
+        </div>
+        <div class="cv-poster-box">
+          <strong>Pengalaman Organisasi</strong>
+          <div>• <b>2013–2026:</b> Sekretaris BPD Desa Sumberejo</div>
+          <div>• <b>2013–2026:</b> Sekretaris Forum BPD Klaten Selatan</div>
+          <div>• <b>2020–Sekarang:</b> Sekretaris R3M Klaten (Relawan Resik-Resik Masjid)</div>
+        </div>
+        <div class="cv-poster-box" style="grid-column:1/-1">
+          <strong>Karya & Ekosistem Digital</strong>
+          <div style="font-size:11.5px;line-height:1.5">ptwebdigitalmarketing.my.id • latifsafruddinia.web.id • jasakelolamedsos.web.id • ceritakitapublisher.my.id • mediadesaonlininfo.web.id • dapurbarokah.online • latifsafruddin.my.id • aisyahnaziya2222-web.github.io/aisyahku • latifsafruddinai-netizen.github.io/AI-DAKWAH • jasalatifsafruddin.web.id</div>
+        </div>
+      </div>
+    </div>
+  `);
+});
+
+// Open Certificate Lightbox
+document.querySelectorAll(".cert-card").forEach(card => {
+  card.addEventListener("click", () => {
+    const item = certificates[Number(card.dataset.cert)];
+    if (!item) return;
+    const modulesHtml = item.modules.length
+      ? `<div style="margin-top:10px"><strong>Daftar Materi Pelatihan:</strong><ul class="modal-list">${item.modules.map(m => `<li>${m}</li>`).join("")}</ul></div>`
+      : "";
+    openModal(item.title, `
+      <span class="modal-badge">${item.badge}</span>
+      <div class="modal-meta-grid">
+        <div><strong>Penyelenggara:</strong><br>${item.organizer}</div>
+        <div><strong>Tanggal:</strong><br>${item.date}</div>
+        <div><strong>Nomor Sertifikat:</strong><br>${item.number}</div>
+        <div><strong>Pejabat Penandatangan:</strong><br>${item.signatory}</div>
+      </div>
+      <p style="font-size:13px;margin:8px 0 0">${item.summary}</p>
+      ${modulesHtml}
+    `);
+  });
+});
 </script>
-</body></html>
+</body>
+</html>
